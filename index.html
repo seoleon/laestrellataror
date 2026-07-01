@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guía para interpretar La Estrella en el tarot: esperanza, recuperación, intuición y nuevos comienzos.">
+  <title>La Estrella: guía para interpretar esperanza, recuperación y nuevos comienzos</title>
+
+  <style>
+    :root {
+      --navy: #13244a;
+      --blue: #285a9b;
+      --sky: #edf6ff;
+      --white: #ffffff;
+      --gold: #d7aa3a;
+      --gold-light: #fff5d8;
+      --text: #25324b;
+      --muted: #63718a;
+      --line: #d7e3f1;
+      --shadow: 0 20px 55px rgba(19, 36, 74, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      line-height: 1.8;
+      background:
+        radial-gradient(circle at 10% 5%, rgba(215, 170, 58, 0.18), transparent 20%),
+        linear-gradient(180deg, #122448 0, #214d86 350px, var(--sky) 350px);
+    }
+
+    .container {
+      width: min(940px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: relative;
+      min-height: 410px;
+      padding: 78px 0 105px;
+      color: var(--white);
+      overflow: hidden;
+    }
+
+    .star {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: #fff;
+      border-radius: 50%;
+      box-shadow: 0 0 13px rgba(255,255,255,.95);
+    }
+
+    .star:nth-child(1) { top: 50px; left: 8%; }
+    .star:nth-child(2) { top: 115px; left: 20%; width: 4px; height: 4px; }
+    .star:nth-child(3) { top: 65px; right: 17%; width: 5px; height: 5px; }
+    .star:nth-child(4) { top: 145px; right: 7%; }
+    .star:nth-child(5) { top: 230px; left: 14%; width: 4px; height: 4px; }
+    .star:nth-child(6) { top: 250px; right: 20%; width: 4px; height: 4px; }
+
+    .badge {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 15px;
+      border: 1px solid rgba(255,255,255,.4);
+      border-radius: 999px;
+      color: #fff5cc;
+      font-family: Arial, sans-serif;
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 780px;
+      margin: 0;
+      font-size: clamp(2.45rem, 6vw, 4.8rem);
+      line-height: 1.06;
+      letter-spacing: -0.05em;
+    }
+
+    .subtitle {
+      max-width: 660px;
+      margin: 22px 0 0;
+      color: rgba(255,255,255,.88);
+      font-size: 1.17rem;
+    }
+
+    main {
+      margin-top: -65px;
+      padding-bottom: 70px;
+    }
+
+    article {
+      padding: clamp(28px, 6vw, 68px);
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    p {
+      margin: 0 0 20px;
+      font-size: 1.07rem;
+    }
+
+    .lead::first-letter {
+      float: left;
+      margin: 8px 11px 0 0;
+      color: var(--gold);
+      font-size: 4.8rem;
+      font-weight: bold;
+      line-height: .77;
+    }
+
+    h2 {
+      margin: 52px 0 17px;
+      color: var(--navy);
+      font-size: clamp(1.55rem, 3vw, 2.2rem);
+      line-height: 1.2;
+    }
+
+    a {
+      color: #79540d;
+      font-weight: 700;
+      text-decoration-color: rgba(121,84,13,.35);
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      text-decoration-color: #79540d;
+    }
+
+    .highlight {
+      margin: 34px 0;
+      padding: 27px 30px;
+      border: 1px solid #ead8a1;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #fffdf5, var(--gold-light));
+    }
+
+    .highlight strong {
+      display: block;
+      margin-bottom: 9px;
+      color: #79540d;
+      font-size: 1.12rem;
+    }
+
+    ul {
+      margin: 0 0 24px;
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+
+    .quote {
+      margin: 38px 0;
+      padding: 28px 30px;
+      border-left: 5px solid var(--gold);
+      background: #f5faff;
+      color: #415170;
+      font-size: 1.16rem;
+      font-style: italic;
+    }
+
+    .closing {
+      margin-top: 45px;
+      padding-top: 30px;
+      border-top: 1px solid var(--line);
+      font-size: 1.12rem;
+    }
+
+    footer {
+      padding: 0 0 40px;
+      color: #5d6d87;
+      font-family: Arial, sans-serif;
+      font-size: .87rem;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      header {
+        min-height: 365px;
+        padding-top: 55px;
+      }
+
+      main {
+        margin-top: -42px;
+      }
+
+      article {
+        border-radius: 20px;
+      }
+
+      p,
+      li {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+
+    <div class="container">
+      <span class="badge">Arcanos mayores · Tarot</span>
+      <h1>La Estrella: guía para interpretar esperanza, recuperación y nuevos comienzos</h1>
+      <p class="subtitle">
+        Una carta que representa calma, ilusión, confianza personal y la posibilidad
+        de reconstruir una etapa desde una perspectiva más luminosa.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <article>
+      <p class="lead">
+        La Estrella es una de las cartas más positivas y esperanzadoras del tarot.
+        Suele aparecer después de etapas de cansancio, decepciones, cambios intensos
+        o momentos de incertidumbre, recordando que todavía hay motivos para confiar
+        en el futuro y avanzar paso a paso.
+      </p>
+
+      <p>
+        Su mensaje está relacionado con la recuperación emocional, la autenticidad,
+        la intuición y la capacidad de volver a conectar con los propios deseos.
+        No habla de soluciones mágicas ni de resultados inmediatos, sino de una etapa
+        en la que las cosas pueden empezar a mejorar cuando existe calma, claridad y
+        disposición para mirar hacia delante.
+      </p>
+
+      <div class="highlight">
+        <strong>La energía principal de La Estrella</strong>
+        Esta carta representa esperanza realista. Invita a recuperar la confianza,
+        reconocer lo aprendido y dar espacio a nuevas oportunidades sin vivir
+        condicionado por dificultades pasadas.
+      </div>
+
+      <h2>Significado general de La Estrella en el tarot</h2>
+
+      <p>
+        La Estrella suele asociarse con alivio, renovación y confianza. En muchas
+        tiradas aparece cuando una persona necesita recuperar la ilusión después de
+        una etapa de confusión o desgaste.
+      </p>
+
+      <p>
+        También puede señalar una conexión más profunda con la intuición. A veces
+        representa el momento en el que alguien empieza a comprender qué necesita
+        realmente, qué debe dejar atrás y hacia dónde quiere orientar sus decisiones.
+      </p>
+
+      <p>
+        Para profundizar en sus símbolos y diferentes interpretaciones, puedes
+        consultar la <a href="https://tarotvidentes.com/blog/significado-la-estrella/" target="_blank" rel="noopener noreferrer">carta de La Estrella en el tarot</a>.
+      </p>
+
+      <h2>La Estrella en el amor</h2>
+
+      <p>
+        En una lectura sentimental, La Estrella suele hablar de vínculos más sinceros,
+        tranquilidad emocional y recuperación de la confianza. Puede aparecer cuando
+        una relación entra en una fase de mayor estabilidad o cuando dos personas
+        empiezan a comunicarse con más honestidad.
+      </p>
+
+      <p>
+        Para una persona soltera, esta carta puede reflejar una etapa de apertura.
+        Después de una decepción o un vínculo complicado, puede indicar que vuelve la
+        capacidad de confiar, conocer personas nuevas y buscar relaciones más alineadas
+        con los propios valores.
+      </p>
+
+      <p>
+        La Estrella también recuerda que el amor no debe construirse desde la
+        necesidad o el miedo a estar solo. Su energía invita a mantener la
+        autenticidad y a no idealizar a otra persona.
+      </p>
+
+      <h2>La Estrella en trabajo y proyectos</h2>
+
+      <p>
+        En asuntos laborales, esta carta puede señalar una mejora gradual, una nueva
+        oportunidad, una etapa de inspiración o el regreso de la motivación después
+        de un periodo complicado.
+      </p>
+
+      <p>
+        Puede aparecer cuando un proyecto empieza a mostrar resultados, cuando surge
+        una colaboración interesante o cuando una persona recupera la confianza en
+        sus capacidades profesionales.
+      </p>
+
+      <ul>
+        <li>Recuperar ilusión por un proyecto que parecía detenido.</li>
+        <li>Mostrar ideas, habilidades o talento con más seguridad.</li>
+        <li>Abrirse a nuevas oportunidades profesionales.</li>
+        <li>Crear objetivos a largo plazo con una visión más optimista.</li>
+        <li>Superar bloqueos derivados de experiencias negativas anteriores.</li>
+      </ul>
+
+      <div class="quote">
+        “La Estrella no exige correr. Recuerda que incluso después de la dificultad,
+        siempre puede existir un camino para volver a empezar.”
+      </div>
+
+      <h2>Cuando aparece como consejo</h2>
+
+      <p>
+        Cuando La Estrella aparece como consejo, suele recomendar calma, confianza y
+        paciencia. Puede indicar que es importante dejar de actuar únicamente desde
+        el miedo y permitir que los deseos personales tengan más espacio.
+      </p>
+
+      <p>
+        También invita a cuidar la energía propia. Es una carta que puede aparecer
+        cuando hace falta descansar, recuperar hábitos positivos, reconectar con
+        amistades o entornos que aportan bienestar y alejarse de situaciones que
+        generan desgaste constante.
+      </p>
+
+      <div class="highlight">
+        <strong>Preguntas que puede plantear La Estrella</strong>
+        ¿Qué necesito recuperar? ¿Qué parte de mí he dejado de escuchar? ¿Qué deseo
+        merece una nueva oportunidad? ¿Qué pequeño cambio puede acercarme a una etapa
+        más tranquila?
+      </div>
+
+      <h2>El lado más sensible de esta carta</h2>
+
+      <p>
+        Aunque La Estrella es una carta favorable, también puede señalar una
+        sensibilidad intensa. Puede ser una advertencia para no depositar todas las
+        expectativas en una única persona, una promesa o un proyecto.
+      </p>
+
+      <p>
+        La esperanza funciona mejor cuando se acompaña de acciones concretas. Confiar
+        en el futuro no significa esperar sin hacer nada, sino tomar decisiones que
+        ayuden a construir una vida más coherente y estable.
+      </p>
+
+      <p class="closing">
+        La Estrella representa una etapa de recuperación y apertura. Su mensaje puede
+        ser especialmente valioso cuando una persona necesita recordar que su presente
+        no tiene por qué repetir las dificultades del pasado y que siempre puede dar
+        un paso hacia un futuro más claro.
+      </p>
+    </article>
+  </main>
+
+  <footer class="container">
+    Artículo informativo sobre tarot y simbología de los arcanos mayores.
+  </footer>
+</body>
+</html>
